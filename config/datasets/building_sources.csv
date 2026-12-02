@@ -1,0 +1,28 @@
+source_id,source_kind,hot_project_id,polygon_path,osm_snapshot_at,esri_release_id,zoom,country,split,estimated,notes
+hot-14858-v1,hot,14858,,2023-09-22T17:44:25Z,WB_2023_R04,17,Ethiopia,train,false,latest retained task-label timestamp; project-level simplification
+hot-15984-v1,hot,15984,,2024-03-31T16:35:01Z,WB_2024_R00,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-15985-v1,hot,15985,,2024-03-31T14:26:00Z,WB_2024_R00,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-16005-v1,hot,16005,,2024-03-12T19:22:26Z,WB_2024_R00,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-16320-v1,hot,16320,,2024-03-12T20:23:21Z,WB_2024_R02,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-16409-v1,hot,16409,,2024-04-10T14:17:24Z,WB_2024_R02,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-16704-v1,hot,16704,,2024-07-19T21:15:12Z,WB_2024_R03,17,South Sudan,train,false,reviewed project-final snapshot
+hot-16708-v1,hot,16708,,2024-07-19T21:15:33Z,WB_2024_R05,17,South Sudan,train,false,reviewed project-final snapshot
+hot-16710-v1,hot,16710,,2024-07-19T21:15:53Z,WB_2024_R06,17,South Sudan,train,false,reviewed project-final snapshot
+hot-16801-v1,hot,16801,,2024-05-23T09:06:04Z,WB_2024_R05,17,South Sudan,train,false,reviewed project-final snapshot
+hot-16834-v1,hot,16834,,2024-05-25T11:02:05Z,WB_2024_R05,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-17297-v1,hot,17297,,2025-01-22T01:16:05Z,WB_2024_R08,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-35877-v1,hot,35877,,2026-02-21T19:11:46Z,WB_2026_R01,17,Chad,train,false,latest retained task-label timestamp; project-level simplification
+hot-35911-v1,hot,35911,,2026-01-25T19:58:26Z,WB_2025_R12,17,Chad,train,false,latest retained task-label timestamp; project-level simplification
+hot-36042-v1,hot,36042,,2025-12-14T20:59:37Z,WB_2025_R11,17,Ethiopia,train,false,latest retained task-label timestamp; project-level simplification
+hot-37659-v1,hot,37659,,2026-01-04T11:30:14Z,WB_2025_R11,17,Ethiopia,train,false,latest retained task-label timestamp; project-level simplification
+hot-41157-v1,hot,41157,,2026-02-16T10:12:42Z,WB_2026_R01,17,South Sudan,train,false,reviewed project-final snapshot
+hot-42312-v1,hot,42312,,2026-02-17T22:59:29Z,WB_2026_R01,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-44854-v1,hot,44854,,2026-04-14T17:42:06Z,WB_2026_R02,17,Chad,train,false,latest retained task-label timestamp; project-level simplification
+hot-44886-v1,hot,44886,,2026-07-14T06:08:33Z,WB_2026_R03,17,Chad,train,false,latest retained task-label timestamp; project-level simplification
+hot-52246-v1,hot,52246,,2026-07-15T07:10:43Z,WB_2026_R05,17,Chad,train,false,latest retained task-label timestamp; project-level simplification
+hot-52247-v1,hot,52247,,2026-08-02T10:52:53Z,WB_2026_R06,17,Chad,train,false,latest retained task-label timestamp; project-level simplification
+hot-58251-v1,hot,58251,,2026-08-02T09:15:52Z,WB_2026_R06,17,South Sudan,train,false,latest retained task-label timestamp; project-level simplification
+hot-58879-v1,hot,58879,,2026-07-28T12:39:09Z,WB_2026_R06,17,South Sudan,test,false,latest retained task-label timestamp; project-level simplification
+hot-39210-v1,polygon,,juba_39210.geojson,2026-03-31T23:59:59Z,WB_2026_R07,17,South Sudan,train,true,Hidden HOT OMDTZ project; project-level OSM date supplied as an estimate
+hot-39969-v1,polygon,,juba_39969.geojson,2026-03-31T23:59:59Z,WB_2026_R07,17,South Sudan,test,true,Hidden HOT OMDTZ project; urban geographic holdout with project-level OSM date supplied as an estimate
+hot-43072-v1,polygon,,juba_43072.geojson,2026-03-31T23:59:59Z,WB_2026_R07,17,South Sudan,train,true,Hidden HOT OMDTZ project; project-level OSM date supplied as an estimate

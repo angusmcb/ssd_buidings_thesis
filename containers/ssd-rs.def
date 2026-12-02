@@ -1,0 +1,39 @@
+Bootstrap: docker
+# python:3.12.3-slim-bookworm, linux/amd64 manifest resolved 2026-07-21.
+# Keep the digest: a tag alone is mutable and would not be reproducible.
+From: python@sha256:fd3817f3a855f6c2ada16ac9468e5ee93e361005bd226fd5a5ee1a504e038c84
+
+%labels
+    org.opencontainers.image.title ssd-rs
+    org.opencontainers.image.description Reproducible ssd-rs training runtime
+    org.opencontainers.image.source https://github.com/angusmcb/ssd_rs
+    org.opencontainers.image.base.name python:3.12.3-slim-bookworm@sha256:fd3817f3a855f6c2ada16ac9468e5ee93e361005bd226fd5a5ee1a504e038c84
+
+%files
+    pyproject.toml /opt/ssd_rs/pyproject.toml
+    uv.lock /opt/ssd_rs/uv.lock
+    src /opt/ssd_rs/src
+    scripts /opt/ssd_rs/scripts
+
+%post
+    export DEBIAN_FRONTEND=noninteractive
+    # Baobab builds use Apptainer fakeroot. Keep apt from switching to the
+    # un-mapped `_apt` UID, which cannot create its temporary config there.
+    apt-get -o APT::Sandbox::User=root update
+    apt-get -o APT::Sandbox::User=root install -y --no-install-recommends \
+        git libgomp1 libglib2.0-0 libgl1 osmium-tool
+    rm -rf /var/lib/apt/lists/*
+    python -m pip install --no-cache-dir uv==0.11.30
+    cd /opt/ssd_rs
+    export UV_PROJECT_ENVIRONMENT=/opt/venv
+    export UV_LINK_MODE=copy
+    uv sync --locked --no-dev
+    rm -rf /root/.cache
+
+%environment
+    export PATH=/opt/venv/bin:$PATH
+    export PYTHONPATH=/opt/ssd_rs/src${PYTHONPATH:+:$PYTHONPATH}
+    export HF_HOME=/tmp/huggingface
+
+%runscript
+    exec python "$@"

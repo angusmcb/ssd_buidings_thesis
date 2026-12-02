@@ -1,0 +1,4 @@
+source_id,release_id,zoom,tile_x,tile_y,reason
+hot-16710-v1,WB_2024_R06,17,76616,62368,bad label
+hot-36042-v1,WB_2025_R11,17,78847,63415,bad label
+hot-39210-v1,WB_2026_R05,17,77025,63772,bad label

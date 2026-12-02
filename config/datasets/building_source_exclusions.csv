@@ -1,0 +1,4 @@
+source_id,area_id,reason,reviewed_on,notes
+hot-16708-v1,56,probable label mismatch across the complete task,2026-08-13,Manual RGB review found 1/1 represented footprints problematic
+hot-16710-v1,18,probable label mismatch across the complete task,2026-08-13,Manual RGB review found 4/4 represented footprints problematic
+hot-16710-v1,39,probable label mismatch across the complete task,2026-08-13,Manual RGB review found 2/2 represented footprints problematic
